@@ -6,4 +6,4 @@ Rudimentary parser turning TeX-like syntax into a Plump DOM.
 | source  | git:https://codeberg.org/shinmera/plump-tex.git |
 | commit  | 9af0349                                       |
 | systems | plump-tex                                     |
-|---------+-----------------------------------------------|
+|---------+-----------------------------------------------| 
